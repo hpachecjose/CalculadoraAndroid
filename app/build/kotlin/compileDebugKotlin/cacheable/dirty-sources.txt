@@ -1,0 +1,11 @@
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\data\AppDatabase.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\domain\CalculatorEngine.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\ui\CalculatorViewModel.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\MainActivity.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\ui\CalculatorScreen.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\data\HistoryEntity.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\data\HistoryRepository.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\data\SettingsRepository.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\ui\Components.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\data\HistoryDao.kt
+C:\Users\henri\OneDrive\Desktop\CalculadoraAndroid\app\src\main\java\com\example\smartcalc\ui\theme\Theme.kt
